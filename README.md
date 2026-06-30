@@ -10,6 +10,10 @@ Pure JavaScript (ES Modules) · HTML5 Canvas API · No build step
 [![No Frameworks](https://img.shields.io/badge/Frameworks-None-2D6A4F?style=flat-square)](#)
 </div>
 
+## Live Demo
+
+[Visualize Algorithms](https://ujjwal-1267.github.io/Sudoku-Solver/)
+
 <br>
 
 ![Algorithm Visualizer — Quick Sort running](assets/hero-quicksort.png)
