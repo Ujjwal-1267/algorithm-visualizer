@@ -8,13 +8,11 @@ Pure JavaScript (ES Modules) · HTML5 Canvas API · No build step
 
 [![Made with Vanilla JS](https://img.shields.io/badge/Made%20with-Vanilla%20JS-2D6A4F?style=flat-square)](#)
 [![No Frameworks](https://img.shields.io/badge/Frameworks-None-2D6A4F?style=flat-square)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-2D6A4F?style=flat-square)](#license)
-
 </div>
 
 <br>
 
-![Algorithm Visualizer — Quick Sort running](assets/images/hero-quicksort.png)
+![Algorithm Visualizer — Quick Sort running](assets/hero-quicksort.png)
 
 <br>
 
@@ -47,13 +45,13 @@ Built to be read, not just used — every file is short, commented, and avoids c
 <td width="50%">
 
 **Sorting — Quick Sort mid-run**
-![Quick Sort visualization](assets/images/sorting-quicksort.png)
+![Quick Sort visualization](assets/sorting-quicksort.png)
 
 </td>
 <td width="50%">
 
 **Graph — Dijkstra's shortest path**
-![Dijkstra visualization](assets/images/graph-dijkstra.png)
+![Dijkstra visualization](assets/graph-dijkstra.png)
 
 </td>
 </tr>
@@ -61,13 +59,13 @@ Built to be read, not just used — every file is short, commented, and avoids c
 <td width="50%">
 
 **Tree — Inorder traversal**
-![Inorder traversal visualization](assets/images/tree-inorder.png)
+![Inorder traversal visualization](assets/tree-inorder.png)
 
 </td>
 <td width="50%">
 
 **Pseudocode panel synced to playback**
-![Pseudocode panel highlighting active line](assets/images/pseudocode-panel.png)
+![Pseudocode panel highlighting active line](assets/pseudocode-panel.png)
 
 </td>
 </tr>
@@ -78,13 +76,13 @@ Built to be read, not just used — every file is short, commented, and avoids c
 <br>
 
 **Custom input validation**
-![Custom array input with validation](assets/images/custom-input.png)
+![Custom array input with validation](assets/custom-input.png)
 
 **Live statistics panel**
-![Live statistics panel showing comparisons and swaps](assets/images/stats-panel.png)
+![Live statistics panel showing comparisons and swaps](assets/stats-panel.png)
 
 **Sidebar — algorithm browser**
-![Sidebar with searchable algorithm list](assets/images/sidebar.png)
+![Sidebar with searchable algorithm list](assets/sidebar.png)
 
 </details>
 
@@ -261,5 +259,5 @@ Then open `http://localhost:8080`.
 
 <br>
 
-## License
+
 
