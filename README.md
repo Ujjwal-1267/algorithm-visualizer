@@ -12,7 +12,7 @@ Pure JavaScript (ES Modules) · HTML5 Canvas API · No build step
 
 ## Live Demo
 
-[Visualize Algorithms](https://ujjwal-1267.github.io/Sudoku-Solver/)
+[Visualize Algorithms](https://ujjwal-1267.github.io/algorithm-visualizer/)
 
 <br>
 
