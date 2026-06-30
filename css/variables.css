@@ -1,0 +1,122 @@
+
+:root {
+  --cream-50:  #FEFCF7;
+  --cream-100: #F5F0E8;
+  --cream-200: #EDE5D8;
+  --cream-300: #D4C5A9;
+  --cream-400: #B8A88A;
+
+  --green-900: #1B4332;
+  --green-800: #2D6A4F;
+  --green-700: #40916C;
+  --green-600: #52B788;
+  --green-400: #95D5B2;
+  --green-200: #D8F3DC;
+
+  --ink-900:   #0F0F0F;
+  --ink-800:   #1A1A1A;
+  --ink-700:   #2C2C2C;
+  --ink-600:   #3D3D3D;
+  --ink-400:   #6B6B6B;
+  --ink-300:   #8A8A8A;
+  --ink-200:   #B0B0B0;
+
+  --red-500:   #C0392B;
+  --red-300:   #E88080;
+  --amber-500: #B8860B;
+  --amber-300: #D4A843;
+  --blue-500:  #2563EB;
+  --blue-300:  #93C5FD;
+
+  --bg-base:        var(--cream-100);
+  --bg-panel:       var(--cream-50);
+  --bg-sidebar:     var(--ink-800);
+  --bg-sidebar-hover: var(--ink-700);
+  --bg-sidebar-active: var(--green-800);
+
+  --border-base:    var(--cream-300);
+  --border-strong:  var(--cream-400);
+  --border-sidebar: var(--ink-600);
+
+  --text-primary:   var(--ink-800);
+  --text-secondary: var(--ink-400);
+  --text-muted:     var(--ink-300);
+  --text-sidebar:   var(--cream-300);
+  --text-sidebar-active: var(--cream-50);
+
+  --accent:         var(--green-800);
+  --accent-hover:   var(--green-700);
+  --accent-light:   var(--green-200);
+
+  
+  --viz-default:    var(--green-700);
+  --viz-compare:    var(--amber-500);
+  --viz-swap:       var(--red-500);
+  --viz-sorted:     var(--green-900);
+  --viz-pivot:      #7B2D8B;
+  --viz-found:      var(--green-600);
+  --viz-current:    var(--blue-500);
+  --viz-visited:    var(--cream-400);
+  --viz-path:       var(--green-600);
+
+
+  --font-mono:      'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --font-display:   'JetBrains Mono', monospace;
+
+  --text-xs:   10px;
+  --text-sm:   11px;
+  --text-base: 13px;
+  --text-md:   14px;
+  --text-lg:   16px;
+  --text-xl:   20px;
+  --text-2xl:  26px;
+
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-bold:    700;
+
+  --leading-tight:  1.2;
+  --leading-base:   1.5;
+  --leading-loose:  1.8;
+
+  --tracking-tight: -0.02em;
+  --tracking-base:  0em;
+  --tracking-wide:  0.08em;
+  --tracking-wider: 0.12em;
+
+ 
+  --sp-1:   4px;
+  --sp-2:   8px;
+  --sp-3:   12px;
+  --sp-4:   16px;
+  --sp-5:   20px;
+  --sp-6:   24px;
+  --sp-8:   32px;
+  --sp-10:  40px;
+  --sp-12:  48px;
+
+
+  --sidebar-width:     220px;
+  --right-panel-width: 300px;
+  --statusbar-height:  32px;
+  --toolbar-height:    52px;
+  --header-height:     48px;
+
+
+  --radius-none:  0px;
+  --radius-sm:    2px;
+  --radius-base:  4px;
+
+  --shadow-sm:  0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md:  0 2px 8px rgba(0,0,0,0.08);
+  --shadow-panel: 2px 0 8px rgba(0,0,0,0.04);
+
+  --t-fast:   80ms ease;
+  --t-base:   150ms ease;
+  --t-slow:   300ms ease;
+
+  --z-base:    1;
+  --z-panel:   10;
+  --z-overlay: 100;
+  --z-toast:   200;
+}

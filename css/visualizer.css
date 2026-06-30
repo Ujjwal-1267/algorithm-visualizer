@@ -1,0 +1,117 @@
+
+#canvas-container {
+  position: relative;
+  background: var(--bg-base);
+}
+
+.canvas-empty-state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-4);
+  pointer-events: none;
+}
+
+.canvas-empty-icon {
+  opacity: 0.15;
+  color: var(--accent);
+}
+
+.canvas-empty-label {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  letter-spacing: var(--tracking-wide);
+}
+
+.canvas-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--t-slow);
+  background-image:
+    linear-gradient(var(--cream-200) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cream-200) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.canvas-grid.visible {
+  opacity: 1;
+}
+
+.canvas-overlay {
+  position: absolute;
+  top: var(--sp-4);
+  right: var(--sp-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  pointer-events: none;
+}
+
+.canvas-overlay-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  background: rgba(255,255,255,0.88);
+  border: 1px solid var(--cream-300);
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  backdrop-filter: blur(4px);
+}
+
+.canvas-overlay-chip strong {
+  color: var(--text-primary);
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+.step-indicator {
+  position: absolute;
+  bottom: var(--sp-4);
+  left: var(--sp-5);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: var(--tracking-wide);
+  pointer-events: none;
+}
+
+.viz-legend {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-label {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.legend-dot.default  { background: var(--viz-default); }
+.legend-dot.compare  { background: var(--viz-compare); }
+.legend-dot.swap     { background: var(--viz-swap); }
+.legend-dot.sorted   { background: var(--viz-sorted); }
+.legend-dot.pivot    { background: var(--viz-pivot); }
+.legend-dot.visited  { background: var(--viz-visited); }
+.legend-dot.path     { background: var(--viz-path); }
+.legend-dot.current  { background: var(--viz-current); }
+.legend-dot.found    { background: var(--viz-found); }
